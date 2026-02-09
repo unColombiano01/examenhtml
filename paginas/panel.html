@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Panel de Indicadores</title>
+<link rel="stylesheet" href="../styles_general.css">
+<link rel="stylesheet" href="../styles/panel.css">
+</head>
+<body>
+
+<!-- esta es la barra principal -->
+<header class="topbar">
+    <div class="left">
+        <a href="../logins/caga_añadir.html" class="action">
+            <img src="../imgs/agregar.svg">
+            Añadir
+        </a>
+        <a href="panel.html" class="action">
+            <img src="../imgs/refresh.svg">
+            Refrescar
+        </a>
+        <a href="../logins/carga_delete.html" class="action">
+            <img src="../imgs/delete.svg" >
+            Eliminar
+        </a>
+    </div>    
+
+    <div class="center">
+        <img src="../imgs/logo.svg">
+    </div>    
+
+    <div class="center2">
+        <a href="../logins/carga_report.html" class="action">
+            <img src="../imgs/reportar.svg">
+            Reportar
+        </a>
+        <a href="../logins/carga_help.html" class="action">
+            <img src="../imgs/ayuda.png" class="ayuda">
+            Ayuda
+        </a>
+    </div>
+
+    <div class="right"> 
+        <a href="../logins/carga_settings.html" class="action2">
+            <img src="../imgs/setings.svg" >
+        </a>
+        <a href="../logins/carga_notification.html" class="action2">
+            <img src="../imgs/notificaciones.svg" >
+        </a>
+        <a href="../logins/carga_user.html" class="action_2">
+            <img src="../imgs/pedrito.png " >
+        </a>
+    </div>
+</header>
+<!-- Aqui comienzo con el panel de tareas -->
+<main class="panel">
+    <h1>Panel de Indicadores</h1>
+    <p>Aquí puedes visualizar los indicadores propuestos y añadidos por tu equipo.</p>
+
+    <table class="panel-table">
+        <tr>
+            <th>Indicador</th>
+            <th>Descripcion</th>
+            <th>Categoría</th>
+            <th>Fecha de Inicio</th>
+            <th>Fecha de Terminacion</th>
+            <th>Formula</th>
+            <th>Frecuencia</th>
+            <th>Cumplimiento</th>
+            <th>Área</th>
+        </tr>
+        <tr class="row-card">
+            <td>Modelado 3D</td>
+            <td>interes por dise...</td>
+            <td>Baja</td>
+            <td>12/05/21</td>
+            <td>12/12/21</td>
+            <td>Met.Agil</td>
+            <td>1/4</td>
+            <td>
+                <div class="progress-circle red" style="--value:31;">
+                    <span>31%</span>
+                </div>
+            </td>
+            <td>Marketing</td>
+            <td class="options"> <a href="../logins/carga_edit.html"> <img src="../imgs/options.svg" alt="options"></a> </td>
+        </tr>
+        <tr class="row-card">
+            <td>Finca Galeon</td>
+            <td>diceño de maque...</td>
+            <td>Baja</td>
+            <td>12/04/21</td>
+            <td>12/05/21</td>
+            <td>Met.Agil</td>
+            <td>1/4</td>
+            <td>
+                <div class="progress-circle red" style="--value:25;">
+                    <span>25%</span>
+                </div>
+            </td>
+            <td>Diceño</td>
+            <td class="options"> <a href="../logins/carga_edit.html"> <img src="../imgs/options.svg" alt="options"></a> </td>
+        </tr>
+        <tr class="row-card">
+            <td>Colegios Pribados</td>
+            <td>se busca llegar a los...</td>
+            <td>media</td>
+            <td>24/04/21</td>
+            <td>12/11/21</td>
+            <td>Met.fibo</td>
+            <td>1/4</td>
+            <td>
+                <div class="progress-circle green" style="--value:80;">
+                    <span>80%</span>
+                </div>
+            </td>
+            <td>Developers</td>
+            <td class="options"> <a href="../logins/carga_edit.html"> <img src="../imgs/options.svg" alt="options"></a> </td>
+        </tr>
+        <tr class="row-card">
+            <td>electrodomesticos</td>
+            <td>venta de electro...</td>
+            <td>media</td>
+            <td>24/04/21</td>
+            <td>12/11/21</td>
+            <td>N/A</td>
+            <td>1/3</td>
+            <td>
+                <div class="progress-circle red" style="--value:32;">
+                    <span>32%</span>
+                </div>
+            </td>
+            <td>Gerencia</td>
+            <td class="options"> <a href="../logins/carga_edit.html"> <img src="../imgs/options.svg" alt="options"></a> </td>
+        </tr>
+        <tr class="row-card">
+            <td>Estrato 2 floridablanca</td>
+            <td>diceño de maque...</td>
+            <td>alta</td>
+            <td>12/04/21</td>
+            <td>12/09/21</td>
+            <td>Met.Expo</td>
+            <td>1/4</td>
+            <td>
+                <div class="progress-circle green" style="--value:95;">
+                    <span>95%</span>
+                </div>
+            </td>
+            <td>Marketing</td>
+            <td class="options"> <a href="../logins/carga_edit.html"> <img src="../imgs/options.svg" alt="options"></a> </td>
+        </tr>
+        <tr class="row-card">
+            <td>jovenes en axion</td>
+            <td>impacto de los sec...</td>
+            <td>alta</td>
+            <td>15/02/21</td>
+            <td>09/11/21</td>
+            <td>Met.Expo</td>
+            <td>1/2</td>
+            <td>
+                <div class="progress-circle orange" style="--value:75;">
+                    <span>75%</span>
+                </div>
+            </td>
+            <td>Diceño</td>
+            <td class="options"> <a href="../logins/carga_edit.html"> <img src="../imgs/options.svg" alt="options"></a> </td>
+        </tr>
+    </table>
+
+    <a href="../logins/caga_añadir.html" class="add">Añadir Elementos</a>
+</main>
+
+</body>
+</html>

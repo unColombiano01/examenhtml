@@ -1,0 +1,360 @@
+/* esta es la barra principal */
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 24px;
+    height: 64px;
+}
+
+.topbar .left,
+.topbar .center {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+/* IZQUIERDA */
+.topbar .left {
+    display: flex;
+    flex: 2;
+    gap: 26px;
+    justify-content: space-between;
+}
+
+/* CENTRO */
+.topbar .center {
+    display: flex;
+    flex: 2;
+    justify-content: center;
+}
+
+.topbar .center img {
+    height: 32px;
+}
+
+.topbar .center2{
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+}
+
+/* DERECHA */
+.topbar .right {
+    display: flex;
+    flex: 1;
+    gap: 18px;
+    justify-content: flex-end;
+}
+
+/* BOTONES CON TEXTO */
+.action {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #070707;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.action img {
+    width: 18px;
+    height: 18px;
+}
+
+.action img.ayuda  {
+    width: 40px;
+    height: 40px;
+}
+/* BOTONES SOLO ICONO */
+
+.action2 {
+    display: inline-flex;
+    align-items:center;
+    justify-content: end;
+}
+
+.action2 img {
+    width: 18px;
+    height: 18px;
+    
+}
+.action_2 img{
+    width: 36px;
+    border-radius: 50%;
+}
+
+/* aqui comienza el panel de tareas */
+.panel{
+    padding: 30px;
+}
+
+.panel h1,
+.panel p{
+    text-align: center;
+}
+
+.panel-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 14px; /* espacio entre filas */
+}
+
+/* CABECERA */
+.panel-table th {
+    text-align: left;
+    font-size: 14px;
+    color: #333;
+    padding: 10px;
+}
+
+/* FILA TIPO TARJETA */
+.row-card td {
+    background: #fff;
+    padding: 14px 12px;
+    font-size: 14px;
+    border-top: 1px solid #e5e5e5;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* Bordes redondeados SOLO extremos */
+.row-card td:first-child {
+    border-left: 1px solid #e5e5e5;
+    border-radius: 30px 0 0 30px;
+}
+
+.row-card td:nth-last-child(2) {
+    border-right: 1px solid #e5e5e5;
+    border-radius: 0 30px 30px 0;
+}
+
+
+/* CUMPLIMIENTO CIRCULAR */
+.progress {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* COLORES */
+.progress.red {
+    border: 3px solid #ff3b3b;
+    color: #ff3b3b;
+}
+
+.progress.green {
+    border: 3px solid #2ecc71;
+    color: #2ecc71;
+}
+
+.progress.orange {
+    border: 3px solid #f39c12;
+    color: #f39c12;
+}
+
+/*esto es para hacer el efecto de circulo con porcentage*/
+.progress-circle {
+    --size: 46px;
+    --thickness: 4px;
+
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+
+    display: grid;
+    place-items: center;
+
+    background:
+        conic-gradient(
+            var(--color) calc(var(--value) * 1%),
+            #e5e5e5 0
+        );
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* círculo interno (hueco) */
+.progress-circle::before {
+    content: "";
+    width: calc(var(--size) - var(--thickness) * 2);
+    height: calc(var(--size) - var(--thickness) * 2);
+    background: white;
+    border-radius: 50%;
+}
+
+/* texto */
+.progress-circle span {
+    position: absolute;
+    color: var(--color);
+}
+
+/* COLORES */
+.progress-circle.red {
+    --color: #ff3b3b;
+}
+
+.progress-circle.green {
+    --color: #2ecc71;
+}
+
+.progress-circle.orange {
+    --color: #f39c12;
+}
+
+
+/* COLUMNA OPCIONES */
+.options{
+    background: transparent !important;
+    border: none !important;
+    padding: 0 8px;
+    text-align: center;
+    width: 40px;
+}
+
+/* este es el boton de la parte de abajo*/
+.add {
+    display: block;             
+    width: fit-content;          
+    margin: 30px auto 0;         
+    padding: 10px 24px;
+    background: #ff6a00;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* =========================
+   📱 MÓVILES
+   ========================= */
+   @media (max-width: 480px) {
+
+    /* TOPBAR */
+    .topbar {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px 16px;
+        gap: 10px;
+    }
+
+    .topbar .left,
+    .topbar .center,
+    .topbar .right {
+        flex: 1 1 100%;
+        justify-content: center;
+    }
+
+    .topbar .left {
+        justify-content: space-between;
+    }
+
+    .topbar .center img {
+        height: 26px;
+    }
+
+    .action span {
+        display: none; /* solo iconos */
+    }
+
+    /* PANEL */
+    .panel {
+        padding: 16px;
+    }
+
+    .panel h1 {
+        font-size: 20px;
+    }
+
+    .panel p {
+        font-size: 14px;
+    }
+
+    /* TABLA -> TARJETAS */
+    .panel-table thead {
+        display: none;
+    }
+
+    .panel-table,
+    .panel-table tbody,
+    .panel-table tr {
+        display: block;
+        width: 100%;
+    }
+
+    .row-card {
+        margin-bottom: 16px;
+    }
+
+    .row-card td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 14px;
+        border-radius: 16px;
+        border: 1px solid #e5e5e5;
+        margin-bottom: 6px;
+    }
+
+    .row-card td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #555;
+    }
+
+    /* progreso */
+    .progress,
+    .progress-circle {
+        margin-left: auto;
+    }
+
+    /* BOTÓN */
+    .add {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* =========================
+ TABLETS
+   ========================= */
+@media (max-width: 768px) {
+
+    .topbar {
+        padding: 0 16px;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+
+    .panel-table {
+        font-size: 13px;
+    }
+
+    .progress-circle {
+        --size: 42px;
+    }
+}
+
+/* =========================
+   PANTALLAS GRANDES
+   ========================= */
+@media (min-width: 1200px) {
+
+    .panel {
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .panel-table {
+        font-size: 14px;
+    }
+}
