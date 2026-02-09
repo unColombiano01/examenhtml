@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f5f6f8;
+    color: #333;
+}
+
+/* CONTENEDOR */
+.servicios-container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* HEADER */
+.servicios-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+    justify-content: space-between;
+
+}
+
+.servicios-header a {
+    background: #ff6600;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.servicios-header a:hover {
+    transform: translateX(-4px);
+}
+
+.servicios-header h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.logo {
+    height: 32px;
+}
+
+.servicios-card {
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+
+    animation: fadeUp 0.6s ease;
+    position: relative;
+}
+
+/* BARRA NARANJA SUPERIOR */
+.servicios-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 6px;
+    width: 100%;
+    background: linear-gradient(90deg, #ff6600, #ff9a3c);
+    border-radius: 20px 20px 0 0;
+}
+
+.servicios-card h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.plan {
+    margin: 15px;  
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    margin-bottom: 20px;
+  }
+
+  .plan:nth-child(2) {
+    margin: 20px 10px; 
+  }
+
+  .plan:nth-child(3) {
+    margin: 20px 10px 5px; 
+  }
+
+  .cancel {
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 20px;
+    background: #e0e0e0;
+    color: #333;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #ff6600;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .alerta {
+    display: none;
+    margin-top: 12px;
+    padding: 12px;
+    background: #ebfcdc;
+    color: #ff6600;
+    border-radius: 8px;
+  }
+  
+  #toggle-alerta:checked ~ .alerta {
+    display: block;
+  }

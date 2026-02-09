@@ -4,10 +4,93 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Planes de Servicios</title>
-<link> rel="stylesheet">
-
+<link rel="stylesheet" href="../styles_general.css">
+<link rel="stylesheet" href="../styles/servicios.css">
 </head>
-<body>
+<body class="bg">
+
+<div class="servicios-container">
     
-</body>
+    <header class="servicios-header">
+        <a href="../logins/carga_panel.html">← Volver</a>
+        <h1>Servicios de pago</h1>
+        <img src="../imgs/logo.svg" class="logo">
+    </header>
+
+    <form action="servicios-card">
+
+        <div class="plan">
+            <p> Plan Gratuito</p>
+            <p>-Solo algunas funciones visibles y accesibles</p>
+            <p>-la atencion al cliente suele variar</p>
+            <p>-Nula capacidad de modificar tareas</p>
+            <p>-Generacion maxima de tareas: 10 tareas</p>
+
+            <input type="checkbox" id="toggle-alerta" hidden>
+                <label for="toggle-alerta" class="btn">
+                  Comprar Paquete
+                </label>
+
+                <div class="alerta alerta-exito">
+                  ✔ Datos enviados correctamente
+                </div>
+          </div>
+        <div class="plan">
+            <p> Plan Basico</p>
+            <p>-Solo algunas funciones visibles pero acceso a unas cuantas funciones</p>
+            <p>-Atencion no tan inmediata pero mas rapida que el gratuito</p>
+            <p>-Nula capacidad de modificar cualquier Tarea</p>
+            <p>-Generacion maxima de tareas: 20 tareas</p>
+
+            <input type="checkbox" id="toggle-alerta" hidden>
+                <label for="toggle-alerta" class="btn">
+                  Comprar Paquete
+                </label>
+
+                <div class="alerta alerta-exito">
+                  ✔ Datos enviados correctamente
+                </div>
+          </div>
+          
+          <div class="plan">
+            <p>Plan Pro</p>
+            <p>-Todas las funciones desbloqueadas y acceso a unos cuantos nuevos apartados</p>
+            <p>-Atencion inmediata</p>
+            <p>-Capacidad de Modificar Cualquier tarea en la que te asignaron</p>
+            <p>-Generacion maxima de tareas: 50 tareas</p>
+
+            <input type="checkbox" id="toggle-alerta" hidden>
+                <label for="toggle-alerta" class="btn">
+                  Comprar Paquete
+                </label>
+
+                <div class="alerta alerta-exito">
+                  ✔ Datos enviados correctamente
+                </div>
+          </div>
+          
+          <table>
+          <div class="plan">
+            <p>Plan Premium</p>
+            <p>-Todas las funciones desbloqueadas</p>
+            <p>-Atencion priorizada al instante</p>
+            <p>-Capacidad de Modificar Cualquier tarea</p>
+            <p>-Generacion maxima de tareas: 100 tareas</p>
+
+            <input type="checkbox" id="toggle-alerta" hidden>
+                <label for="toggle-alerta" class="btn">
+                  Comprar Paquete
+                </label>
+
+                <div class="alerta alerta-exito">
+                  ✔ Datos enviados correctamente
+                </div>
+          </div>
+        </table>
+        </tr>
+
+            <div class="actions">
+            <a href="../logins/carga_panel.html" class="cancel">Cancelar</a>
+        </div>
+    </form>
 </html>
