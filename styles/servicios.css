@@ -58,38 +58,6 @@ body {
     position: relative;
 }
 
-/* BARRA NARANJA SUPERIOR */
-.servicios-card::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    height: 6px;
-    width: 100%;
-    background: linear-gradient(90deg, #ff6600, #ff9a3c);
-    border-radius: 20px 20px 0 0;
-}
-
-.servicios-card h2 {
-    margin-top: 0;
-    margin-bottom: 20px;
-}
-
-.plan {
-    margin: 15px;  
-    background-color: rgb(255, 255, 255);
-    padding: 10px;
-    margin-bottom: 20px;
-  }
-
-  .plan:nth-child(2) {
-    margin: 20px 10px; 
-  }
-
-  .plan:nth-child(3) {
-    margin: 20px 10px 5px; 
-  }
-
   .cancel {
     text-decoration: none;
     padding: 10px 22px;

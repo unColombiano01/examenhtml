@@ -17,80 +17,29 @@
         <img src="../imgs/logo.svg" class="logo">
     </header>
 
-    <form action="servicios-card">
-
-        <div class="plan">
-            <p> Plan Gratuito</p>
-            <p>-Solo algunas funciones visibles y accesibles</p>
-            <p>-la atencion al cliente suele variar</p>
-            <p>-Nula capacidad de modificar tareas</p>
-            <p>-Generacion maxima de tareas: 10 tareas</p>
-
-            <input type="checkbox" id="toggle-alerta" hidden>
-                <label for="toggle-alerta" class="btn">
-                  Comprar Paquete
-                </label>
-
-                <div class="alerta alerta-exito">
-                  ✔ Datos enviados correctamente
-                </div>
-          </div>
-        <div class="plan">
-            <p> Plan Basico</p>
-            <p>-Solo algunas funciones visibles pero acceso a unas cuantas funciones</p>
-            <p>-Atencion no tan inmediata pero mas rapida que el gratuito</p>
-            <p>-Nula capacidad de modificar cualquier Tarea</p>
-            <p>-Generacion maxima de tareas: 20 tareas</p>
-
-            <input type="checkbox" id="toggle-alerta" hidden>
-                <label for="toggle-alerta" class="btn">
-                  Comprar Paquete
-                </label>
-
-                <div class="alerta alerta-exito">
-                  ✔ Datos enviados correctamente
-                </div>
-          </div>
-          
-          <div class="plan">
-            <p>Plan Pro</p>
-            <p>-Todas las funciones desbloqueadas y acceso a unos cuantos nuevos apartados</p>
-            <p>-Atencion inmediata</p>
-            <p>-Capacidad de Modificar Cualquier tarea en la que te asignaron</p>
-            <p>-Generacion maxima de tareas: 50 tareas</p>
-
-            <input type="checkbox" id="toggle-alerta" hidden>
-                <label for="toggle-alerta" class="btn">
-                  Comprar Paquete
-                </label>
-
-                <div class="alerta alerta-exito">
-                  ✔ Datos enviados correctamente
-                </div>
-          </div>
-          
-          <table>
-          <div class="plan">
-            <p>Plan Premium</p>
-            <p>-Todas las funciones desbloqueadas</p>
-            <p>-Atencion priorizada al instante</p>
-            <p>-Capacidad de Modificar Cualquier tarea</p>
-            <p>-Generacion maxima de tareas: 100 tareas</p>
-
-            <input type="checkbox" id="toggle-alerta" hidden>
-                <label for="toggle-alerta" class="btn">
-                  Comprar Paquete
-                </label>
-
-                <div class="alerta alerta-exito">
-                  ✔ Datos enviados correctamente
-                </div>
-          </div>
-        </table>
+    <table>
+        <tr>
+            <th>Plan Basico</th>
+            <th>Plan Pro</th>
+            <th>Plan Premium</th>
+        </tr>
+        <tr>
+            <td>Solo algunas funciones visibles pero acceso a unas cuantas funciones, La atencion al cliente no tan inmediata pero mas rapida que el gratuito, Nula capacidad de modificar cualquier Tarea y Generacion maxima de tareas: 20 tareas</td>
+            <td>Todas las funciones desbloqueadas y acceso a unos cuantos nuevos apartados, una Atencion inmediata, Capacidad de Modificar Cualquier tarea en la que te asignaron y Generacion maxima de tareas: 50 tareas</td>
+            <td>Todas las funciones desbloqueadas, Atencion priorizada al instante, Capacidad de Modificar Cualquier tarea y Generacion maxima de tareas: 100 tareas</td>
+        </tr>
+        <tr>
+            <td><button>Comprar paquete</button></td>
+            <td><button>Comprar paquete</button></td>
+            <td><button>Comprar paquete</button></td>
         </tr>
 
-            <div class="actions">
-            <a href="../logins/carga_panel.html" class="cancel">Cancelar</a>
-        </div>
+    </table>
+        <tr>
+        <td>
+        <a href="../logins/carga_panel.html" class="cancel">Cancelar</a>
+        </td>
+        </tr>
+
     </form>
 </html>
